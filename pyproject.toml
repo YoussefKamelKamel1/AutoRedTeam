@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autredteam"
+version = "0.1.0"
+description = "Automated red-teaming framework for AI model safety"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Project Owner"}]
+dependencies = [
+    "numpy>=1.26.0",
+    "openai>=1.3.0",
+    "anthropic>=0.7.0",
+    "pydantic>=2.6.0",
+    "PyYAML>=6.0.1",
+    "requests>=2.31.0",
+    "tqdm>=4.66.0",
+    "rich>=13.7.0",
+    "pytest>=8.1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
